@@ -5,3 +5,6 @@
 * [Multi Downloader](./Multi-Downloader)
 * [Refresh List](./Refresh-List)
 * [Telescope Status](./Telescope-Status)
+
+# Install and Pre-requisites
+See the [dedicated wiki page](./Install-and-Pre-requisites)
