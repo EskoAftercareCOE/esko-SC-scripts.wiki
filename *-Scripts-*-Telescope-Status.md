@@ -1,7 +1,7 @@
 # Telescope Status
 | **description** | adds TeleScope info to customer panel |
 | ---: | :--- |
-| **install/source** | [:floppy_disk:](https://github.com/tuxfre/esko-SC-scripts/raw/master/ServiceCloud Telescope Status.user.js "Install the script") • [:page_with_curl:](./ServiceCloud Telescope Status.user.js "See the source") |
+| **install/source** | [:floppy_disk:](https://github.com/tuxfre/esko-SC-scripts/raw/master/ServiceCloud Telescope Status.user.js "Install the script") • [:page_with_curl:](https://github.com/tuxfre/esko-SC-scripts/blob/master/ServiceCloud Telescope Status.user.js "See the source") |
 | **status** | working fine |
 | **config** | Use the gear icon (![gear icon](https://documentation.cpanel.net/download/attachments/9895955/Gear%20Icon.png?version=4&modificationDate=1451940421609&api=v2 "Gear Icon")) next to the customer code in the top right info panel |
 | **tested OK with** | Safari + TM  / Firefox + GM |
