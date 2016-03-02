@@ -10,4 +10,4 @@
 See the [dedicated wiki page](./Install-and-Pre-requisites)
 
 # Issues & feature requests
-Please use the [Issue tracker](https://github.com/tuxfre/esko-SC-scripts/issues/new)
+Please use the [Issue tracker](https://github.com/tuxfre/esko-SC-scripts/issues/new) (registration on GitHub required)
