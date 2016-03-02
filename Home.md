@@ -1,10 +1,10 @@
 # Available scripts
-* [Refresh List](./Refresh-List)
-* [Declutter Edit Form](./Declutter-Edit-Form)
-* [Local Links](./Local-Links)
-* [Multi Downloader](./Multi-Downloader)
-* [Refresh List](./Refresh-List)
-* [Telescope Status](./Telescope-Status)
+* [Refresh List](./*-Scripts-*-Refresh-List)
+* [Declutter Edit Form](./*-Scripts-*-Declutter-Edit-Form)
+* [Local Links](./*-Scripts-*-Local-Links)
+* [Multi Downloader](./*-Scripts-*-Multi-Downloader)
+* [Refresh List](./*-Scripts-*-Refresh-List)
+* [Telescope Status](./*-Scripts-*-Telescope-Status)
 
 # Install and Pre-requisites
 See the [dedicated wiki page](./Install-and-Pre-requisites)
