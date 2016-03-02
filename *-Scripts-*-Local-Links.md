@@ -4,7 +4,7 @@
 
 | **description** | changes jobfolder links to direct system links (file:// or smb://) |
 | ---: | :--- |
-| **install/source** | [:floppy_disk:](https://github.com/tuxfre/esko-SC-scripts/raw/master/ServiceCloud Local Links.user.js "Install the script") • [:page_with_curl:](./ServiceCloud Local Links.user.js "See the source") |
+| **install/source** | Not available |
 | **status** | **BROKEN** |
 | **tested OK with** | Firefox + GM / Safari + TM / Chrome + TM |
 | **known issues**|  The link that we used was removed from ServiceCloud |
