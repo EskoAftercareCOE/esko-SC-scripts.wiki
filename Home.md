@@ -1,14 +1,14 @@
 # Available scripts
-* [Declutter Edit Form](./*-Scripts-*-Declutter-Edit-Form): Folds up some part of the form when editing a case to save screen estate
-* [List View Highlighter](./*-Scripts-*-List-View-Highlighter): Highlights some logs depending on the time left to match RT
-* Local Links: **BROKEN**
-* [Multi Downloader](./*-Scripts-*-Multi-Downloader): allows for downloading all of the of attachements from an email view in one click
-* [Refresh List](./*-Scripts-*-Refresh-List): refreshes any list view at user-defined interval
-* [Telescope Status](./*-Scripts-*-Telescope-Status): adds TeleScope info to customer panel
+* **[Declutter Edit Form](./*-Scripts-*-Declutter-Edit-Form)**: Folds up some part of the form when editing a case to save screen estate
+* **[List View Highlighter](./*-Scripts-*-List-View-Highlighter)**: Highlights some logs depending on the time left to match RT
+* **Local Links**: **BROKEN**
+* **[Multi Downloader](./*-Scripts-*-Multi-Downloader)**: allows for downloading all of the of attachements from an email view in one click
+* **[Refresh List](./*-Scripts-*-Refresh-List)**: refreshes any list view at user-defined interval
+* **[Telescope Status](./*-Scripts-*-Telescope-Status)**: adds TeleScope info to customer panel
 
 
 # Install and Pre-requisites
-See the [dedicated wiki page](./Install-and-Pre-requisites)
+See the dedicated **[wiki page](./Install-and-Pre-requisites)**.
 
 # Issues & feature requests
-Please use the [Issue tracker](https://github.com/tuxfre/esko-SC-scripts/issues/new) (free [GitHub account](https://github.com/join?return_to=https%3A%2F%2Fgithub.com%2Ftuxfre%2Fesko-SC-scripts%2Fissues%2Fnew&source=login) required)
+Please use the [Issue tracker](https://github.com/tuxfre/esko-SC-scripts/issues/new) (free [GitHub account](https://github.com/join?return_to=https%3A%2F%2Fgithub.com%2Ftuxfre%2Fesko-SC-scripts%2Fissues%2Fnew&source=login) required).
