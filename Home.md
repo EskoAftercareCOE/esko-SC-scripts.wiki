@@ -15,3 +15,4 @@ See the dedicated **[wiki page](./Install-and-Pre-requisites)**.
 
 # Issues & feature requests
 Please use the [Issue tracker](https://github.com/tuxfre/esko-SC-scripts/issues/new) (free [GitHub account](https://github.com/join?return_to=https%3A%2F%2Fgithub.com%2Ftuxfre%2Fesko-SC-scripts%2Fissues%2Fnew&source=login) required).
+> Help and FAQs regarding GitHub itself (creating an account, submitting issues ...) can be found on their [https://help.github.com/](help pages).
