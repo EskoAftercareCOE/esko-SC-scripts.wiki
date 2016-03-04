@@ -1,5 +1,8 @@
 # Available scripts
+* **[Clean View Dropdown](./*-Scripts-*-Clean-View-Dropdown)**: Removes some items from the views dropdown list
+* **Clean View Toolbar**: **BROKEN**
 * **[Declutter Edit Form](./*-Scripts-*-Declutter-Edit-Form)**: Folds up some part of the form when editing a case to save screen estate
+* **Email Signature**: **BROKEN**
 * **[List View Highlighter](./*-Scripts-*-List-View-Highlighter)**: Highlights some logs depending on the time left to match RT
 * **Local Links**: **BROKEN**
 * **[Multi Downloader](./*-Scripts-*-Multi-Downloader)**: allows for downloading all of the of attachements from an email view in one click
