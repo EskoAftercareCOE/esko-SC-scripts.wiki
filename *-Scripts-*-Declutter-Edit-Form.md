@@ -5,3 +5,11 @@
 | **status** | :heavy_check_mark: _(working ok)_ |
 | **tested OK with** | Safari + TM & FF + GM |
 | **todo**| make it configurable & when a section is unfolded replace + by - |
+
+
+***
+
+
+As a picture is worth a thousand words, here's what you should have:
+![result](https://cloud.githubusercontent.com/assets/600530/13529381/31129c3a-e21c-11e5-9e52-d139987da376.png)
+by clicking on the [+] you can fold/unfold the corresponding section.
