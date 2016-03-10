@@ -4,7 +4,7 @@
 * **[Declutter Edit Form](./*-Scripts-*-Declutter-Edit-Form)**: Folds up some part of the form when editing a case to save screen estate
 * **Email Signature**: **BROKEN**
 * **[List View Highlighter](./*-Scripts-*-List-View-Highlighter)**: Highlights some logs depending on the time left to match RT
-* **Local Links**: **BROKEN**
+* **[Local Links](./*-Scripts-*-Local-Links)**: changes jobfolder links to direct system links (file:// or smb://)
 * **[Multi Downloader](./*-Scripts-*-Multi-Downloader)**: allows for downloading all of the of attachements from an email view in one click
 * **[Refresh List](./*-Scripts-*-Refresh-List)**: refreshes any list view at user-defined interval
 * **[Telescope Status](./*-Scripts-*-Telescope-Status)**: adds TeleScope info to customer panel
