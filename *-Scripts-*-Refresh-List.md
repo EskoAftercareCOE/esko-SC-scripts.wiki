@@ -9,3 +9,4 @@
 | **tested OK with** | Firefox + GM / Safari + TM / Chrome + TM |
 | **known issues** | Somtimes the config icon is displayed next to wrong objects |
 | **todo**|  nothing |
+| **note 1**|  If you adjust the settings, please use the reload function from your browser (CMD+R or CTRL+R) in order for the new settings to be taken into account. |
