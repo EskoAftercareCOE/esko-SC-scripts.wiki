@@ -7,7 +7,8 @@
 | **tested OK with** | Firefox + GM / Safari + TM |
 | **known issues**|  None so far |
 | **todo**|  More testing |
-| **notes**|  By default, the script will remove all the items that aren't custom views, if you want to keep certain views in the list you have to go to the configuration pane (by clicking on ![gear icon](https://documentation.cpanel.net/download/attachments/9895955/Gear%20Icon.png?version=4&modificationDate=1451940421609&api=v2 "Gear Icon")) and remove them from the exclude list. |
+| **note 1**|  By default, the script will remove all the items that aren't custom views, if you want to keep certain views in the list you have to go to the configuration pane (by clicking on ![gear icon](https://documentation.cpanel.net/download/attachments/9895955/Gear%20Icon.png?version=4&modificationDate=1451940421609&api=v2 "Gear Icon")) and remove them from the exclude list. |
+| **note 2**|  If you adjust the settings, please use the reload function from your browser (CMD+R or CTRL+R) in order for the new settings to be taken into account. |
 
 ***
 
