@@ -5,7 +5,7 @@
 | **install/source** | [:floppy_disk:](https://github.com/tuxfre/esko-SC-scripts/raw/master/ServiceCloud%20Local%20Links.user.js "Install the script") • [:page_with_curl:](https://github.com/tuxfre/esko-SC-scripts/blob/master/ServiceCloud%20Local%20Links "See the source") |
 | **status** | **Testing** |
 | **tested OK with** | Firefox + GM / Safari + TM / Chrome + TM |
-| **known issues**|  Requires a few workaround with Firefox |
+| **known issues**|  Requires a few workarounds with Firefox |
 | **todo**|  Test |
 
 ## Notes regarding Firefox
