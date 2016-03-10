@@ -1,11 +1,21 @@
 # Local Links 
-> Beware, this script is obsolete because the left hand pane has no links anymore.
-> This change means that the script has to be rewritten from scratch to use the other link (no guarantee)
 
 | **description** | changes jobfolder links to direct system links (file:// or smb://) |
 | ---: | :--- |
-| **install/source** | Not available |
-| **status** | **BROKEN** |
+| **install/source** | [:floppy_disk:](https://github.com/tuxfre/esko-SC-scripts/raw/master/ServiceCloud%20Local%20Links.user.js "Install the script") • [:page_with_curl:](https://github.com/tuxfre/esko-SC-scripts/blob/master/ServiceCloud%20Local%20Links "See the source") |
+| **status** | **Testing** |
 | **tested OK with** | Firefox + GM / Safari + TM / Chrome + TM |
-| **known issues**|  The link that we used was removed from ServiceCloud |
-| **todo**|  Rewrite from scratch |
+| **known issues**|  Requires a few workaround with Firefox |
+| **todo**|  Test |
+
+## Notes regarding Firefox
+By default, Firefox doesn't allow opening local links from the browser, this is a choice made by the developers from the Mozilla Foundation for security reasons.
+
+We can circumvent these security measures, but it requires some intervention from the user:
+
+1. You must copy the linked "[user.js](https://raw.githubusercontent.com/tuxfre/esko-SC-scripts/master/.resources/user.js)" file in your [Firefox profile folder](http://kb.mozillazine.org/Profile_folder_-_Firefox#Navigating_to_the_profile_folder).
+2. You install the user script as usual, by clicking on the floppy disk [:floppy_disk:](https://github.com/tuxfre/esko-SC-scripts/raw/master/ServiceCloud%20Local%20Links.user.js "Install the script").
+3. You **must** restart your browser.
+4. The first time you will click on a local link (starting either with smb:// or file://) Firefox will ask you which application you wish to use:![Launch application dialog (Windows)](https://cloud.githubusercontent.com/assets/600530/13671362/d592676a-e6cf-11e5-9cc3-886585437bc5.png)
+  * under Windows you should browse to the binary of the Windows Explorer (c:\Windows\explorer.exe)
+  * under Mac OS you should choose the Finder (/System/Library/CoreServices/Finder.app) 
