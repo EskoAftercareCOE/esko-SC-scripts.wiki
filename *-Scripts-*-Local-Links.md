@@ -19,3 +19,8 @@ We can circumvent these security measures, but it requires some intervention fro
 4. The first time you will click on a local link (starting either with smb:// or file://) Firefox will ask you which application you wish to use:![Launch application dialog (Windows)](https://cloud.githubusercontent.com/assets/600530/13671362/d592676a-e6cf-11e5-9cc3-886585437bc5.png)
   * under Windows you should browse to the binary of the Windows Explorer (c:\Windows\explorer.exe)
   * under Mac OS you should choose the Finder (/System/Library/CoreServices/Finder.app) 
+
+## Notes Regarding Google Chrome
+By default, Chrome doesn't allow opening local links from the browser, like with Firefox, this is a choice made by the developers for security reasons.
+
+In some cases, we can bypass some of these limitations using an extension called "[LocalLinks](https://chrome.google.com/webstore/detail/locallinks/fkkidcgelfcjmebocoaicnelkbnpgpmm)". But unlike with Firefox, this solution doesn't allow to open the folder within the system file browser (Windows Explorer or Mac OS Finder).
