@@ -2,7 +2,7 @@
 
 ## 14-mar-16
 ### Telescope Status updated
-Following [issue #5](https://github.com/tuxfre/esko-SC-scripts/issues/5), the Telescope script was updated to version 4 (due to a last minute bug).
+Following [issue #5](https://github.com/tuxfre/esko-SC-scripts/issues/5), the Telescope script was updated to version 4 (iso 3, due to a last minute bug).
 This new version adds an extra preference to define which server to look at:
 ![extra pref](https://cloud.githubusercontent.com/assets/600530/13746761/2730da7a-e9f5-11e5-8e93-012671b7f6f4.png)
 
