@@ -1,5 +1,26 @@
 # Announcements
 
+## 16-mar-16
+### Declutter updated
+Following [@andsesko](https://github.com/andsesko)'s very good suggestion in [issue #4](https://github.com/tuxfre/esko-SC-scripts/issues/4), the script was rewritten from scratch.
+
+This version now uses the value of the "Status" field to determine what should be visible/hidden. 
+This means that for example, when you pick "Sent to License", you'll see only the sections "Case Information" and "License Information", all the rest will be hidden.
+
+It also comes with an exciting and innovative new feature. When a section is folded, its fold/unfold link will display [+] whereas when it's unfolded the link will display [-]. :wink: 
+
+> The script comes with defaults for each item in the "Status" dropdown. Some of these presets were determined in an arbitrary fashion, if they don't suit your needs please open an issue so we can discuss it.
+
+
+
+## 15-mar-16
+### Highlighter updated
+An update to the date detection algorithm was made. The highlighter should now support all the dates formats in use in the organisation.
+Some formats are still not recognized, and may never be. Currently we advise against using:
+* English (Australia)
+* English (India)
+* Spanish (Mexico)
+as these ServiceCloud locales can't be distinguished from the English (US) locale.
 ## 14-mar-16
 ### Telescope Status updated
 Following [issue #5](https://github.com/tuxfre/esko-SC-scripts/issues/5), the Telescope script was updated to version 5 (iso 3, due to a last minute bug and a small change).
