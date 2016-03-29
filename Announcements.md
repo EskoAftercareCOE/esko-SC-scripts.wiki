@@ -1,5 +1,9 @@
 # Announcements
 
+## 26-mar-16
+### Beta branch
+Today a beta branch was added to the repo. It's meant for very early testing and will be unstable. **It is not recommended using it for "normal" support operations.** Some selected users will be directed to beta scripts for testing purposes. See the dedicated [wiki page](https://github.com/tuxfre/esko-SC-scripts/wiki/%C3%9CBER-BETA) for more details.
+
 ## 16-mar-16
 ### Declutter updated
 Following [@andsesko](https://github.com/andsesko)'s very good suggestion in [issue #4](https://github.com/tuxfre/esko-SC-scripts/issues/4), the script was rewritten from scratch.
