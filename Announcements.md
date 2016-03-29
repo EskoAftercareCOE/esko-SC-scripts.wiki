@@ -24,6 +24,7 @@ Some formats are still not recognized, and may never be. Currently we advise aga
 * English (Australia)
 * English (India)
 * Spanish (Mexico)
+
 as these ServiceCloud locales can't be distinguished from the English (US) locale.
 ## 14-mar-16
 ### Telescope Status updated
