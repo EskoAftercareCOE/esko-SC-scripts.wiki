@@ -7,4 +7,4 @@ The purpose is to allow some users to test new features or new scripts without b
 
 The "ÜBER-BETA" branch is highly unstable and very very likely to break your system, it is strongly advised against using it if you weren't invited to do so (and you will receive no support whatsoever). 
 
-If you accept the risks, you will be rewarded by new, shiny, cool (and mostly broken) features before everyone else, and you will be able to show of at the coffee corner.
+If you accept the risks, you will be rewarded by new, shiny, cool (and mostly broken) features before everyone else, and you will be able to show off at the coffee corner.
