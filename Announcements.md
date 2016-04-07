@@ -11,7 +11,13 @@ The documentation is to be updated shortly, in the meantime, please refer to thi
 ***
 
 ### Preference library location changed
-It appeared today that the site "openuserjs.org" which hosts the library used to offer the preference panes to some script isn't properly functioning. As a workaround, all scripts using that library were quickly updated to use an alternate location for this script (directly from the author's github). If you experience issues with the preference panes, or with scripts using preference panes, please deinstall them and reinstall them in order to be sure they are using the new location for this library.
+It appeared today that the site "openuserjs.org" which hosts the library used to offer the preference panes to some scripts isn't properly functioning. As a workaround, all scripts using that library were quickly updated to use an alternate location for this script (directly from the author's github). If you experience issues with the preference panes, or with scripts using preference panes, please deinstall them and reinstall them in order to be sure they are using the new location for this library.
+
+Here are the potentially affected scripts:
+* ServiceCloud Telescope Status.user.js
+* ServiceCloud Refresh List.user.js
+* ServiceCloud Clean View Dropdown.user.js
+* ServiceCloud Local Links.user.js
 
 Really sorry for the trouble.
 
