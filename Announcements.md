@@ -1,5 +1,17 @@
 # Announcements
 
+## 07-apr-16
+### Local links updated
+Following issue #12, the local link scripts was updated. It now features the usual "gear icon" for configuration next to the Windows jobfolder link. This allows user to pick which server (EMEA, NALA, APAC) they want to open when clicking a link.
+![Prefs](https://cloud.githubusercontent.com/assets/600530/14348877/8c66baa4-fcbf-11e5-9e83-8e69e43e33ff.png)
+The documentation is to be updated shortly, in the meantime, please refer to this post.
+
+
+### Preference library location changed
+It appeared today that the site "openuserjs.org" which hosts the library used to offer the preference panes to some script isn't properly functioning. As a workaround, all scripts using that library were quickly updated to use an alternate location for this script (directly from the author's github). If you experience issues with the preference panes, or with scripts using preference panes, please deinstall them and reinstall them in order to be sure they are using the new location for this library.
+Really sorry for the trouble.
+
+
 ## 26-mar-16
 ### Beta branch
 Today a beta branch was added to the repo. It's meant for very early testing and will be unstable. **It is not recommended using it for "normal" support operations.** Some selected users will be directed to beta scripts for testing purposes. See the dedicated [wiki page](https://github.com/tuxfre/esko-SC-scripts/wiki/%C3%9CBER-BETA) for more details.
