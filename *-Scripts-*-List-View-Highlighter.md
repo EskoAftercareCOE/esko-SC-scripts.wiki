@@ -14,6 +14,8 @@
 In case some lines aren't highlighted or if the tooltips show negative values, please include your Service Cloud Language & Time Zone settings in the ticket.
 ![Language & Time Zone](https://cloud.githubusercontent.com/assets/600530/13672234/351a9640-e6d4-11e5-890f-f9831fb384fe.png)
 
+Also, please make sure to include the "Date/Time opened" column in any screen capture!
+
 ***
 
 ## Example output
