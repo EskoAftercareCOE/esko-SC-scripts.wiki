@@ -3,7 +3,7 @@
 | **description** | changes jobfolder links to direct system links (file:// or smb://) |
 | ---: | :--- |
 | **install/source** | [:floppy_disk:](https://github.com/tuxfre/esko-SC-scripts/raw/master/ServiceCloud%20Local%20Links.user.js "Install the script") • [:page_with_curl:](https://github.com/tuxfre/esko-SC-scripts/blob/master/ServiceCloud%20Local%20Links "See the source") |
-| **config** | Use the gear icon (![gear icon](https://documentation.cpanel.net/download/attachments/9895955/Gear%20Icon.png?version=4&modificationDate=1451940421609&api=v2 "Gear Icon")) on the right of ServiceCloud's top toolbar to choose which server you use (EMEA, NALA, APAC) |
+| **config** | Use the gear icon (![gear](https://cloud.githubusercontent.com/assets/600530/14376563/931162ae-fd6a-11e5-9846-54ecfea1b443.png)) on the right of ServiceCloud's top toolbar to choose which server you use (EMEA, NALA, APAC) |
 | **status** | **Testing** |
 | **tested with** | Firefox + GM / Safari + TM :+1: / Chrome + TM |
 | **known issues**|  Requires a few workarounds with Firefox and Chrome |
