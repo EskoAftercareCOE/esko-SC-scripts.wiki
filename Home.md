@@ -16,6 +16,7 @@ See the dedicated **[wiki page](./Install-and-Pre-requisites)**.
 
 # News and updates
 Check the ["Announcements" page on the Wiki](https://github.com/tuxfre/esko-SC-scripts/wiki/Announcements).
+Don't hesitate to visit this page often!
 
 
 # Issues & feature requests
