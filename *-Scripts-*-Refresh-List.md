@@ -7,6 +7,6 @@
 | **status** | working fine |
 | **config** | Use the gear icon (![gear icon](https://documentation.cpanel.net/download/attachments/9895955/Gear%20Icon.png?version=4&modificationDate=1451940421609&api=v2 "Gear Icon")) on the right of ServiceCloud's top toolbar |
 | **tested OK with** | Firefox + GM / Safari + TM / Chrome + TM |
-| **known issues** | Somtimes the config icon is displayed next to wrong objects |
+| **known issues** | Sometimes the config icon is displayed next to wrong objects |
 | **todo**|  nothing |
 | **note 1**|  If you adjust the settings, please use the reload function from your browser (CMD+R or CTRL+R) in order for the new settings to be taken into account. |
