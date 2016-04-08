@@ -3,7 +3,7 @@
 | ---: | :--- |
 | **install/source** | [:floppy_disk:](https://github.com/tuxfre/esko-SC-scripts/raw/master/ServiceCloud%20Clean%20View%20Dropdown.user.js "Install the script") • [:page_with_curl:](https://github.com/tuxfre/esko-SC-scripts/blob/master/ServiceCloud%20Clean%20View%20Dropdown.user.js "See the source") |
 | **status** | Working |
-| **config** | Use the gear icon (![gear icon](https://documentation.cpanel.net/download/attachments/9895955/Gear%20Icon.png?version=4&modificationDate=1451940421609&api=v2 "Gear Icon")) next to the drop down list to modify the filters |
+| **config** | Use the gear icon (![gear](https://cloud.githubusercontent.com/assets/600530/14376563/931162ae-fd6a-11e5-9846-54ecfea1b443.png)) next to the drop down list to modify the filters |
 | **tested OK with** | Firefox + GM / Safari + TM |
 | **known issues**|  None so far |
 | **todo**|  More testing |
