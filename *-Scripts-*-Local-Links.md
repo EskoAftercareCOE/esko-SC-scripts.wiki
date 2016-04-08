@@ -3,10 +3,12 @@
 | **description** | changes jobfolder links to direct system links (file:// or smb://) |
 | ---: | :--- |
 | **install/source** | [:floppy_disk:](https://github.com/tuxfre/esko-SC-scripts/raw/master/ServiceCloud%20Local%20Links.user.js "Install the script") • [:page_with_curl:](https://github.com/tuxfre/esko-SC-scripts/blob/master/ServiceCloud%20Local%20Links "See the source") |
+| **config** | Use the gear icon (![gear icon](https://documentation.cpanel.net/download/attachments/9895955/Gear%20Icon.png?version=4&modificationDate=1451940421609&api=v2 "Gear Icon")) on the right of ServiceCloud's top toolbar to choose which server you use (EMEA, NALA, APAC) |
 | **status** | **Testing** |
 | **tested with** | Firefox + GM / Safari + TM :+1: / Chrome + TM |
-| **known issues**|  Requires a few workarounds with Firefox |
+| **known issues**|  Requires a few workarounds with Firefox and Chrome |
 | **todo**|  Test |
+| **note 1**|  If you adjust the settings, please use the reload function from your browser (CMD+R or CTRL+R) in order for the new settings to be taken into account. |
 
 ## Notes regarding Firefox
 By default, Firefox doesn't allow opening local links from the browser, this is a choice made by the developers from the Mozilla Foundation for security reasons.
