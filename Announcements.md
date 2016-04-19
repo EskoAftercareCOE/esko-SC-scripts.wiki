@@ -1,5 +1,13 @@
 # Announcements
 
+## 19-apr-16
+### Another external library issue
+If you tried to install or update some userscripts today you may have faced a "404" error. That was because one of the external libraries used in the script was moved.
+
+The scripts were adapted to reflect this change. 
+
+_Thanks to Tom (TD) for spotting this one!_
+
 ## 12-apr-16
 ### Telescope updated
 After 4 beta versions, the telescope userscript received an important update today. Now, when you click on a customer code, you will see a popup menu with shortcuts to more informations about this customer:
