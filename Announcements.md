@@ -1,16 +1,16 @@
 # Announcements
 
-## 13-niv-16
+## 13-nov-16
 ### Safari upgrades
 If you have recently upgraded Safari on your Mac, please remember to check if there's no update for TamperMonkey. 
 It could, under some circumstances, cause the userscripts not to work.
 
 We do not provide support in installing or upgrading Safari and/or Tampermonkey, please check [this page](https://support.apple.com/en-us/HT203051) for more infos Safari and extension management.
 
+ 
 
 ***
-Older posts
-***
+#Older posts
 
 
 ## 19-apr-16
