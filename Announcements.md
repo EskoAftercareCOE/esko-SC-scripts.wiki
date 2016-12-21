@@ -4,6 +4,11 @@
 ### New ServiceCloud edit form layout
 As some of you have noted (thanks TD) a new layout of the edit form has broken the declutter script. When one selects an item in the Status dropdown the items shown or hidden don't bear any contextual relation to the status.
 BEVI is aware of the issue and working on a fix. Due to limited time it may not be release before early 2017.
+ 
+
+***
+#Older posts
+
 
 ## 13-nov-16
 ### Safari upgrades
@@ -11,12 +16,6 @@ If you have recently upgraded Safari on your Mac, please remember to check if th
 It could, under some circumstances, cause the userscripts not to work.
 
 We do not provide support in installing or upgrading Safari and/or Tampermonkey, please check [this page](https://support.apple.com/en-us/HT203051) for more infos Safari and extension management.
-
- 
-
-***
-#Older posts
-
 
 ## 19-apr-16
 ### Another external library issue
