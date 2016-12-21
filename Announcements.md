@@ -1,5 +1,10 @@
 # Announcements
 
+## 32-dec-16
+### New ServiceCloud edit form layout
+As some of you have noted (thanks TD) a new layout of the edit form has broken the declutter script. When one selects an item in the Status dropdown the items shown or hidden don't bear any contextual relation to the status.
+@tuxfre is aware of the issue and working on a fix. Due to limited time it may not be release before early 2017.
+
 ## 13-nov-16
 ### Safari upgrades
 If you have recently upgraded Safari on your Mac, please remember to check if there's no update for TamperMonkey. 
