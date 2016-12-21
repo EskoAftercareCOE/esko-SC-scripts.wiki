@@ -3,7 +3,8 @@
 ## 32-dec-16
 ### New ServiceCloud edit form layout
 As some of you have noted (thanks TD) a new layout of the edit form has broken the declutter script. When one selects an item in the Status dropdown the items shown or hidden don't bear any contextual relation to the status.
-BEVI is aware of the issue and working on a fix. Due to limited time it may not be release before early 2017.
+BEVI is aware of the issue and working on a fix (see [issue 16](https://github.com/tuxfre/esko-SC-scripts/issues/16)).
+Due to limited time it may not be release before early 2017.
  
 
 ***
