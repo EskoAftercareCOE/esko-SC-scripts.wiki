@@ -1,16 +1,30 @@
 # Announcements
 
-## 32-dec-16
+## 22-dec-16
+### New ServiceCloud edit form layout **_FIXED_**!
+The script has been adapted and quickly tested.
+
+Please update your scripts from the repository.
+
+for example, using TamperMonkey (our recommended plug-in) you can force the update by using the "Check for userscript updates" menu item.
+
+![screen shot 2016-12-22 at 10 03 13](https://cloud.githubusercontent.com/assets/600530/21420496/605e62be-c82e-11e6-8b7c-bc24a24c2873.png)
+
+
+Check commit [6bb79d2](https://github.com/tuxfre/esko-SC-scripts/commit/6bb79d2091b61aac213cee375753e0e6726ca5ed) for details or go to [issue 16](https://github.com/tuxfre/esko-SC-scripts/issues/16)
+ 
+
+***
+#Older posts
+
+
+## 21-dec-16
 ### New ServiceCloud edit form layout
 As some of you have noted (thanks TD) a new layout of the edit form has broken the declutter script. When one selects an item in the Status dropdown the items shown or hidden don't bear any contextual relation to the status.
 
 BEVI is aware of the issue and working on a fix (see [issue 16](https://github.com/tuxfre/esko-SC-scripts/issues/16)).
 
 Due to limited time it may not be release before early 2017.
- 
-
-***
-#Older posts
 
 
 ## 13-nov-16
