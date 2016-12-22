@@ -6,7 +6,7 @@ The script has been adapted and quickly tested.
 
 Please update your scripts from the repository.
 
-for example, using TamperMonkey (our recommended plug-in) you can force the update by using the "Check for userscript updates" menu item.
+For example, using TamperMonkey (our recommended plug-in) you can force the update by using the "Check for userscript updates" menu item.
 
 ![screen shot 2016-12-22 at 10 03 13](https://cloud.githubusercontent.com/assets/600530/21420496/605e62be-c82e-11e6-8b7c-bc24a24c2873.png)
 
