@@ -1,7 +1,14 @@
 # Announcements
 
 ## 22-dec-16
-### New ServiceCloud edit form layout **_FIXED_**!
+### 1. Christmas present for the Key Users
+The scripts were made compatible with the Accept Sandbox URL, it means that now we can test and anticipate changes better.
+
+All the changes pushed in this week's update (see below) have already been tested successfully on the sandbox!
+
+
+
+### 2. New ServiceCloud edit form layout **_FIXED_**!
 The script has been adapted and quickly tested.
 
 Please update your scripts from the repository.
