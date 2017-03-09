@@ -1,1 +1,1 @@
-![esko](https://www.esko.com/design/esko/img/logo-esko-new.png "Esko")
+![esko](https://www.esko.com/Content/Images/logo-esko.png "Esko")
