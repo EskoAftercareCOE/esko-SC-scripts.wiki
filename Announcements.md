@@ -1,5 +1,50 @@
 # Announcements
 
+## 29-Mar-17
+I'm aware that it's been a while since anything was posted here... probably means the scripts aren't that bad and don't need much upgrades or bug fixes 😂.
+But brace yourselves, because, today, there will be a lot of reading to compensate for the previous silence.
+
+### New feature for "Local Links" userscript: OS detection
+From today on the local links userscript is more intelligent (less stupid) and knows which OS your browser is running on. That means it'll only show you the relevant link (Mac or Windows). If for some reason the script is unable to determine your OS, you'll be presented with both links (Mac and Windows).
+
+Your browser should automatically update the userscript to this latest version (**v12**) withing 24-48h.
+
+
+_(see https://github.com/tuxfre/esko-SC-scripts/commit/93722b17a8e8377bcb92deb543df47e336bcba06 for technical details of this change)_
+
+### New scripts floating around
+There have been tests of various magnitude for two new userscripts:
+* ServiceCloud Better Chatter Tabs.user.js
+* ServiceCloud Better Files Widget.user.js
+
+Both are still in pre-release phase within the Solutions Team (_thanks girls and guys!_) and suffer a great lack of documentation (as in "_no documentation whatsoever_").
+Feel free to try them out, but expect some issues and changes as they aren't released yet.
+
+
+#### And what do they do?
+
+#### ServiceCloud Better Chatter Tabs.user.js
+Simple, it turns this:
+
+![before](https://cloud.githubusercontent.com/assets/600530/24445136/3378c384-1469-11e7-8e3a-d4898235400b.png)
+
+into that
+
+![after](https://cloud.githubusercontent.com/assets/600530/24445135/335c1c3e-1469-11e7-83de-3939c3235785.png)
+
+
+No options, no complex use... just a cleaner Chatter toolbar.
+
+
+#### ServiceCloud Better Files Widget.user.js
+This one actually comes from user requests (thanks EVCR & JF). It offers:
+* a bigger file list, displaying all files by default (instead of only the 4 more recent files)
+* direct links to the files (no more nagging info page before you can view your screenshots)
+* a "Delete" function in the file's context drop-down menu
+* a direct file preview (for most images and PDFs) when you hover the file name within ServiceCloud's interface (no browsing, no Finder/Windows Explorer, no tabs) 
+##### Known limitations: if you have a weird screen resolution/configuration it may be that the placement of the preview overlaps the link causing what JF called the "disco" effect (preview blinking). There is currently an [issue](https://github.com/tuxfre/esko-SC-scripts/issues/20) open for that, but unfortunately no solution...
+
+
 ## 22-dec-16
 ### 1. Christmas present for the Key Users
 The scripts were made compatible with the Accept Sandbox URL, it means that now we can test and anticipate changes better.
