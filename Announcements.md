@@ -1,5 +1,12 @@
 # Announcements
 
+## 20-Apr-17
+### Spring Cleaning
+As some of you have noticed ([see issue 21](https://github.com/tuxfre/esko-SC-scripts/issues/21)), there were some wiki pages that were broken. This has now been fixed.
+
+I used the opportunity to clean the home page and make Better Chatter Tabs and Better Files Widget "official". They now have their own wiki pages and entries on the home page. Don't hesitate to install and test them.
+
+
 ## 29-Mar-17
 I'm aware that it's been a while since anything was posted here... probably means the scripts aren't that bad and don't need much upgrades or bug fixes 😂.
 But brace yourselves, because, today, there will be a lot of reading to compensate for the previous silence.
