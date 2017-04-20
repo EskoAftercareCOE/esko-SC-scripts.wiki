@@ -2,6 +2,7 @@
 | script | description |
 | ---: | :--- |
 | **[Better Chatter Tabs](./*-Scripts-*-Better-Chatter-Tabs)** | Makes a more compact Chatter Bar |
+| **[Better Files Widget](./*-Scripts-*-Better-Files-Widget)** | Better file management widget |
 | **[Clean View Dropdown](./*-Scripts-*-Clean-View-Dropdown)** | Removes some items from the views dropdown list |
 | **[Declutter Edit Form](./*-Scripts-*-Declutter-Edit-Form)** | Folds up some part of the form when editing a case to save screen estate |
 | **[List View Highlighter](./*-Scripts-*-List-View-Highlighter)** | Highlights some logs depending on the time left to match RT |
