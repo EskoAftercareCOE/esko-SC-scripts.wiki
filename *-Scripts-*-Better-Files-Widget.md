@@ -1,4 +1,4 @@
-#  ServiceCloud Better Files Widget
+# Better Files Widget
 | **description** | Better file management widget |
 | ---: | :--- |
 | **install/source** | [:floppy_disk:](https://github.com/tuxfre/esko-SC-scripts/raw/master/ServiceCloud%20Better%20Files%20Widget.user.js "Install the script") • [:page_with_curl:](https://github.com/tuxfre/esko-SC-scripts/blob/master/ServiceCloud%20Better%20Files%20Widget.user.js "See the source") |
