@@ -1,11 +1,13 @@
 # Available scripts
-* **[Better Chatter Tabs](./*-Scripts-*-Better-Chatter-Tabs)**: Makes a more compact Chatter Bar
-* **[Clean View Dropdown](./*-Scripts-*-Clean-View-Dropdown)**: Removes some items from the views dropdown list
-* **[Declutter Edit Form](./*-Scripts-*-Declutter-Edit-Form)**: Folds up some part of the form when editing a case to save screen estate
-* **[List View Highlighter](./*-Scripts-*-List-View-Highlighter)**: Highlights some logs depending on the time left to match RT
-* **[Local Links](./*-Scripts-*-Local-Links)**: changes jobfolder links to direct system links (file:// or smb://)
-* **[Refresh List](./*-Scripts-*-Refresh-List)**: refreshes any list view at user-defined interval
-* **[Telescope Status](./*-Scripts-*-Telescope-Status)**: adds TeleScope info to customer panel
+| script | description |
+| ---: | :--- |
+| **[Better Chatter Tabs](./*-Scripts-*-Better-Chatter-Tabs)** | Makes a more compact Chatter Bar |
+| **[Clean View Dropdown](./*-Scripts-*-Clean-View-Dropdown)** | Removes some items from the views dropdown list |
+| **[Declutter Edit Form](./*-Scripts-*-Declutter-Edit-Form)** | Folds up some part of the form when editing a case to save screen estate |
+| **[List View Highlighter](./*-Scripts-*-List-View-Highlighter)** | Highlights some logs depending on the time left to match RT |
+| **[Local Links](./*-Scripts-*-Local-Links)** | changes jobfolder links to direct system links (file:// or smb://) |
+| **[Refresh List](./*-Scripts-*-Refresh-List)** | refreshes any list view at user-defined interval |
+| **[Telescope Status](./*-Scripts-*-Telescope-Status)** | adds TeleScope info to customer panel |
 
 
 # Install and Pre-requisites
