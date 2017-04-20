@@ -5,7 +5,7 @@
 * **Email Signature**: **BROKEN**
 * **[List View Highlighter](./*-Scripts-*-List-View-Highlighter)**: Highlights some logs depending on the time left to match RT
 * **[Local Links](./*-Scripts-*-Local-Links)**: changes jobfolder links to direct system links (file:// or smb://)
-* **[Multi Downloader](./*-Scripts-*-Multi-Downloader)**: allows for downloading all of the of attachements from an email view in one click
+* **[Multi Downloader](./*-Scripts-*-Multi-Downloader)**: **NOT WORKING**
 * **[Refresh List](./*-Scripts-*-Refresh-List)**: refreshes any list view at user-defined interval
 * **[Telescope Status](./*-Scripts-*-Telescope-Status)**: adds TeleScope info to customer panel
 
