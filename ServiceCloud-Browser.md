@@ -27,6 +27,7 @@ No need for admin rights
 
 ### And if I use a Mac?
 Sorry, no plans on making a Mac version yet...
+You can still use it on your VM though.
 
 ### How to install?
 Just unzip and start '_FirefoxPortable.exe_'
