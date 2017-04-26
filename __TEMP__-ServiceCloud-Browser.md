@@ -28,4 +28,4 @@ No need for admin rights
 Just unzip and start '_FirefoxPortable.exe_'
 
 ### Where can I get it?
-[Here]
+[Here!](https://github.com/tuxfre/esko-SC-scripts/raw/master/.resources/ServiceCloud%20Portable.zip)
