@@ -25,6 +25,9 @@ Any 64bits Windows OS.
 Storage can be remote or removable.
 No need for admin rights
 
+### And if I use a Mac?
+Sorry, no plans on making a Mac version yet...
+
 ### How to install?
 Just unzip and start '_FirefoxPortable.exe_'
 
