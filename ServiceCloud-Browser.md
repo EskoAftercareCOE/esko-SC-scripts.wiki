@@ -14,10 +14,11 @@ This idea came to life after an interesting exchange with our friend Andy (thank
 3. Pre-installed with a better password management utility (lasptass)
 4. Pre-installed with a Screenshot and annotation utility
 5. Pre-installed with a (S)FTP client 
-6. Search the Esko wiki from the address bar (!)
-7. Direct access to ServiceCloud login page (via home page)
-8. More security with HTTPS Everywhere enabled by default
-9. Green theme (Esko-feeling)
+6. Pre-installed with instant translation within your window (using Google translate) 
+7. Search the Esko wiki from the address bar (!)
+8. Direct access to ServiceCloud login page (via home page)
+9. More security with HTTPS Everywhere enabled by default
+10. Green theme (Esko-feeling)
 
 ### What are the system requirements?
 Any 64bits Windows OS.
