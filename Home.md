@@ -9,6 +9,7 @@
 | **[Local Links](./*-Scripts-*-Local-Links)** | changes jobfolder links to direct system links (file:// or smb://) |
 | **[Refresh List](./*-Scripts-*-Refresh-List)** | refreshes any list view at user-defined interval |
 | **[Telescope Status](./*-Scripts-*-Telescope-Status)** | adds TeleScope info to customer panel |
+| **[Browser](./ServiceCloud-Browser):fire:** | all the scripts, _and more_, bundled inside a Portable Firefox |
 
 
 # Install and Pre-requisites
