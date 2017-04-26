@@ -1,4 +1,4 @@
-# ServiceCloud Browser
+# ServiceCloud Browser :fire:
 ## A new way to use the scripts
 ### What is it?
 This is a portable Firefox browser, pre-configured with all the ServiceCloud Scripts and a few goodies.
