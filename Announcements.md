@@ -4,7 +4,7 @@
 ### New tool: the Browser 🔥!
 No need to install anything anymore to benefit from the script, just unzip a file and use ServiceCloud, with all the scripts pre-installed and pre-configured.
 
-Check [ServiceCloud Browser :fire:](/wiki/ServiceCloud-Browser) for more details.
+Check [ServiceCloud Browser :fire:](https://github.com/tuxfre/esko-SC-scripts/wiki/ServiceCloud-Browser) for more details.
 
 (_note: the browser currently supports Windows 64bits only_)
 
