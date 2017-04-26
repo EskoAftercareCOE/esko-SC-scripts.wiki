@@ -1,5 +1,13 @@
 # Announcements
 
+## 26-Apr-17
+### New tool: the Browser 🔥!
+No need to install anything anymore to benefit from the script, just unzip a file and use ServiceCloud, with all the scripts pre-installed and pre-configured.
+
+Check [ServiceCloud Browser :fire:](/wiki/ServiceCloud-Browser) for more details.
+
+(_note: the browser currently supports Windows 64bits only_)
+
 ## 20-Apr-17
 ### Spring Cleaning
 As some of you have noticed ([see issue 21](https://github.com/tuxfre/esko-SC-scripts/issues/21)), there were some wiki pages that were broken. This has now been fixed.
