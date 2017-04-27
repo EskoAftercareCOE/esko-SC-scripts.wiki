@@ -38,4 +38,4 @@ Please be aware that Firefox (or Firefox Portable) are not Esko products and no 
 :bangbang: Please refer to Mozilla's [help pages](https://support.mozilla.org/en-US/products/firefox) in case of issues.
 
 ### Where can I get it?
-[Here!](https://github.com/tuxfre/esko-SC-scripts/raw/master/.resources/ServiceCloud%20Portable.zip)
+[Here!](https://github.com/tuxfre/esko-SC-scripts/releases/download/27-Apr2017/ServiceCloud.Portable.zip)
