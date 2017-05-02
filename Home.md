@@ -4,7 +4,8 @@
 | **[Better Chatter Tabs](./*-Scripts-*-Better-Chatter-Tabs)** | Makes a more compact Chatter Bar |
 | **[Better Files Widget](./*-Scripts-*-Better-Files-Widget)** | Better file management widget |
 | **[Clean View Dropdown](./*-Scripts-*-Clean-View-Dropdown)** | Removes some items from the views dropdown list |
-| **[Declutter Edit Form](./*-Scripts-*-Declutter-Edit-Form)** | Folds up some part of the form when editing a case to save screen estate |
+| **[Declutter Edit Form](./*-Scripts-*-Declutter-Edit-Form)** | Folds up some parts of the form when editing a case to save screen estate |
+| **[Entreprise Customer Highlighter](./*-Scripts-*-Entreprise-Customer-Highlighter)** | Highlights (blinks) cases from entreprise customers |
 | **[List View Highlighter](./*-Scripts-*-List-View-Highlighter)** | Highlights some logs depending on the time left to match RT |
 | **[Local Links](./*-Scripts-*-Local-Links)** | changes jobfolder links to direct system links (file:// or smb://) |
 | **[Refresh List](./*-Scripts-*-Refresh-List)** | refreshes any list view at user-defined interval |
