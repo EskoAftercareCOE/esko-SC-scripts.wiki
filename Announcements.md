@@ -1,5 +1,12 @@
 # Announcements
 
+## 5-May-17
+### Entreprise Highlighter
+A new script has appeared in the repo this week, the Entreprise Highlighter. As the name suggests it aims at highlighting cases created for Entreprise customers by making them blink (yep, just like when you were [surfing the net in the 90s](https://www.youtube.com/watch?v=s1_yx_Eg9v4) using Netscape 3 under Windows 95).
+
+> Note: It requires the view to have the "Entreprise customer" column in order to be able to detect and blink the lines (as of today this is the case for "CS: Solutions Support Engineers EMEA").
+
+
 ## 26-Apr-17
 ### New tool: the Browser 🔥!
 No need to install anything anymore to benefit from the script, just unzip a file and use ServiceCloud, with all the scripts pre-installed and pre-configured.
